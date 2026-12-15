@@ -1,362 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Precision Mobile Detailing | San Marcos</title>
-  <meta name="description" content="Precision Mobile Detailing — mobile detailing in San Marcos & North County. Call or text to book. $10 off first detail." />
-
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile Detailing in San Marcos, CA | Precision Mobile Detailing</title>
+<meta name="description" content="Mobile car detailing in San Marcos, CA. Text your vehicle, ZIP code and photos to Precision Mobile Detailing and get a quote.">
+<link rel="canonical" href="https://blueguy419.github.io/Precision-Mobile-Detailing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Precision Mobile Detailing">
+<meta property="og:title" content="Mobile Detailing in San Marcos, CA | Precision Mobile Detailing">
+<meta property="og:description" content="I come to you. Text your vehicle, ZIP code and photos for a quote.">
+<meta property="og:url" content="https://blueguy419.github.io/Precision-Mobile-Detailing/">
+<meta property="og:image" content="https://blueguy419.github.io/Precision-Mobile-Detailing/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Precision Mobile Detailing logo beside a glossy black Tesla sedan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/barlow-semi-condensed-latin-800-normal.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json" id="business">
+{
+  "@context": "https://schema.org",
+  "@type": "AutomotiveBusiness",
+  "name": "Precision Mobile Detailing",
+  "description": "Mobile car detailing in San Marcos, California.",
+  "url": "https://blueguy419.github.io/Precision-Mobile-Detailing/",
+  "image": "https://blueguy419.github.io/Precision-Mobile-Detailing/assets/share.jpg",
+  "logo": "https://blueguy419.github.io/Precision-Mobile-Detailing/assets/logo-800.webp",
+  "address": { "@type": "PostalAddress", "addressLocality": "San Marcos", "addressRegion": "CA", "addressCountry": "US" },
+  "areaServed": [{ "@type": "City", "name": "San Marcos, CA" }],
+  "sameAs": ["https://www.instagram.com/precisionpromobiledetailing/"]
+}
+</script>
 </head>
-
 <body>
-  <!-- Top Nav -->
-  <header class="header">
-    <div class="container nav">
-      <a class="brand" href="#top" aria-label="Precision Mobile Detailing home">
-        <img class="logo" src="assets/logo.png" alt="Precision Mobile Detailing logo">
-        <div class="brandText">
-          <div class="brandName">Precision Mobile Detailing</div>
-          <div class="brandSub">Mobile detailing • San Marcos + nearby</div>
-        </div>
-      </a>
+<a class="skip" href="#main">Skip to content</a>
+<aside id="preview" hidden>
+  <details><summary>Preview: <span id="flagCount"></span> to confirm before launch</summary><ul id="flags"></ul></details>
+</aside>
 
-      <nav class="links" aria-label="Primary navigation">
-        <a href="#services">Services</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#flyers">Flyers</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a class="pillBtn" href="#contact">Contact</a>
-      </nav>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main"><img src="assets/logo-320.webp" width="320" height="235" alt="Precision Mobile Detailing, home"></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#dealers">Dealerships</a><a href="#faq">Questions</a>
+    </nav>
+    <a class="call" data-call href="#quote">Call</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
 
-      <button class="menuBtn" id="menuBtn" aria-label="Open menu">☰</button>
+<main id="main">
+  <section class="hero">
+    <div class="photo"><img src="assets/hero-black-tesla-1000.webp" srcset="assets/hero-black-tesla-640.webp 640w, assets/hero-black-tesla-1000.webp 1000w, assets/hero-black-tesla-1364.webp 1364w" sizes="(min-width:900px) 56vw, 100vw" width="1364" height="1063" fetchpriority="high" alt="Glossy black Tesla sedan with dark wheels parked on a driveway, reflecting the house beside it"></div>
+    <div class="say">
+      <h1>Mobile Car Detailing in San Marcos, CA</h1>
+      <p>I bring the detail to your driveway. Text me your vehicle, your ZIP code and a few photos, and I’ll reply with a quote.</p>
+      <div class="acts"><a class="btn" data-text="quote" href="#quote">Text for a Quote</a><a class="plain" href="#work">See Our Work</a></div>
     </div>
+  </section>
 
-    <div class="container mobileMenu" id="mobileMenu" aria-label="Mobile navigation">
-      <a href="#services">Services</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#flyers">Flyers</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
+  <section id="services" class="wrap">
+    <h2>Services</h2>
+    <p class="lead">Every quote depends on the vehicle and its condition. Tell me what you have and what’s bothering you about it.</p>
+    <ul id="serviceList"></ul>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Recent Details</h2>
+      <div class="shots">
+        <button type="button" data-shot="0"><img loading="lazy" src="assets/black-tesla-800.webp" srcset="assets/black-tesla-480.webp 480w, assets/black-tesla-800.webp 800w" sizes="(min-width:900px) 33vw, 84vw" width="1364" height="1705" alt="Black Tesla sedan on a concrete driveway, seen from the front corner"><span>View larger</span></button>
+        <button type="button" data-shot="1"><img loading="lazy" src="assets/white-toyota-800.webp" srcset="assets/white-toyota-480.webp 480w, assets/white-toyota-800.webp 800w" sizes="(min-width:900px) 33vw, 84vw" width="1364" height="1705" alt="White Toyota SUV with black wheels on a driveway with a few wet spots"><span>View larger</span></button>
+        <button type="button" data-shot="2"><img loading="lazy" src="assets/white-jeep-800.webp" srcset="assets/white-jeep-480.webp 480w, assets/white-jeep-800.webp 800w" sizes="(min-width:900px) 33vw, 84vw" width="1364" height="1705" alt="White four-door Jeep Wrangler seen from behind, with a pressure washer and hose on the driveway"><span>View larger</span></button>
+      </div>
+      <p>More on Instagram: <a data-ig href="https://www.instagram.com/precisionpromobiledetailing/">@precisionpromobiledetailing</a></p>
     </div>
-  </header>
+  </section>
 
-  <!-- Hero -->
-  <main id="top">
-    <section class="hero">
-      <div class="container heroGrid">
-        <div class="heroLeft">
-          <div class="badgeRow">
-            <span class="badge">Available in the San Marcos area • We come to you</span>
-          </div>
-
-          <h1 class="heroTitle">
-            Clean car, no stress.<br />
-            <span class="accent">Mobile detailing</span> that looks expensive.
-          </h1>
-
-          <p class="heroDesc">
-            Fast, affordable, and professional detailing at your home, apartment, or office.
-            Ask about your <strong>$10 off first detail</strong>.
-          </p>
-
-          <div class="ctaRow">
-            <a class="btn primary" href="tel:+19493751329">Call: (949) 375-1329</a>
-            <a class="btn ghost" href="sms:+19493751329?&body=Hi%20Precision%20Mobile%20Detailing!%20I%20want%20to%20book%20a%20detail.%20My%20car%20is%20a%20____%20and%20I%20need%20____.%20I%E2%80%99m%20located%20in%20____.%20Best%20time%20is%20____.">Text to book</a>
-          </div>
-
-          <div class="miniStats">
-            <div class="statCard">
-              <div class="statTop">⭐ 5.0</div>
-              <div class="statSub">Local satisfaction</div>
-            </div>
-            <div class="statCard">
-              <div class="statTop">Same-day</div>
-              <div class="statSub">When available</div>
-            </div>
-            <div class="statCard">
-              <div class="statTop">Mobile</div>
-              <div class="statSub">We bring supplies</div>
-            </div>
-          </div>
-
-          <div class="chips">
-            <span class="chip">✅ Exterior + interior options</span>
-            <span class="chip">✅ Apartment-friendly</span>
-            <span class="chip">✅ Great for resale</span>
-          </div>
-        </div>
-
-        <aside class="heroRight">
-          <div class="card">
-            <div class="cardHead">
-              <div class="cardTitle">Quick Quote</div>
-              <div class="cardSub">Send a text and we’ll respond fast.</div>
-            </div>
-
-            <form id="quoteForm" class="form">
-              <label class="label">
-                Car type
-                <input name="carType" placeholder="Sedan / SUV / Truck" required />
-              </label>
-
-              <label class="label">
-                Service
-                <select name="service" required>
-                  <option value="" disabled selected>Select…</option>
-                  <option value="Quick Wash">Quick Wash</option>
-                  <option value="Exterior Detail">Exterior Detail</option>
-                  <option value="Full Detail">Full Detail</option>
-                  <option value="Wax Finish (Quote)">Wax Finish (Quote)</option>
-                </select>
-              </label>
-
-              <label class="label">
-                Location (City)
-                <input name="city" placeholder="San Marcos / Escondido / Vista" required />
-              </label>
-
-              <button class="btn primary full" type="submit">Text this info</button>
-              <p class="fine">This opens your Messages app — no info is stored on this site.</p>
-            </form>
-          </div>
-        </aside>
+  <section id="quote">
+    <div class="wrap">
+      <div>
+        <h2>Get your quote by text</h2>
+        <p>Fill this in and your messaging app opens with the details already typed. Check it, attach photos of your car, and hit send.</p>
+        <p>This asks for a quote. It doesn’t book an appointment. We’ll agree on a time in the text thread.</p>
+        <noscript><p><strong>This form needs JavaScript.</strong> You can message <a href="https://www.instagram.com/precisionpromobiledetailing/">@precisionpromobiledetailing</a> on Instagram instead.</p></noscript>
       </div>
-    </section>
-
-    <!-- Services -->
-    <section id="services" class="section">
-      <div class="container">
-        <h2>Services</h2>
-        <p class="muted">Pick a package — we’ll make it look right.</p>
-
-        <div class="grid3">
-          <div class="box">
-            <h3>Quick Wash</h3>
-            <ul>
-              <li>Hand wash + dry</li>
-              <li>Wheels + tires</li>
-              <li>Quick wipe-down</li>
-            </ul>
-            <div class="boxFoot">Best for maintenance</div>
-          </div>
-
-          <div class="box">
-            <h3>Exterior Detail</h3>
-            <ul>
-              <li>Foam wash + dry</li>
-              <li>Wheel + tire deep clean</li>
-              <li>Windows + trim wipe</li>
-            </ul>
-            <div class="boxFoot">Best for shine</div>
-          </div>
-
-          <div class="box">
-            <h3>Full Detail</h3>
-            <ul>
-              <li>Interior vacuum + wipe</li>
-              <li>Exterior detail included</li>
-              <li>Door jambs + finishing touches</li>
-            </ul>
-            <div class="boxFoot">Best overall value</div>
-          </div>
+      <form id="form" novalidate>
+        <div class="f"><label for="year">Vehicle year</label><input id="year" name="year" inputmode="numeric" maxlength="4" autocomplete="off" aria-describedby="e-year"><p class="err" id="e-year"></p></div>
+        <div class="f"><label for="zip">ZIP code</label><input id="zip" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" aria-describedby="e-zip"><p class="err" id="e-zip"></p></div>
+        <div class="f w"><label for="car">Make and model</label><input id="car" name="car" autocomplete="off" aria-describedby="e-car"><p class="err" id="e-car"></p></div>
+        <div class="f w"><label for="service">Service</label><select id="service" name="service"></select></div>
+        <div class="f w"><label for="notes">Notes (optional)</label><textarea id="notes" name="notes" rows="3" maxlength="500" aria-describedby="h-notes"></textarea><p class="hint" id="h-notes">Pet hair, stains, or anything else I should know</p></div>
+        <button class="btn w" type="submit">Text for a Quote</button>
+        <div id="after" class="w" hidden tabindex="-1">
+          <p><strong>Messages didn’t open?</strong> Copy your message and text it to <span data-phone></span>, or call.</p>
+          <div class="acts"><button class="btn line" type="button" data-copy>Copy message</button><a class="btn line" data-call href="#quote">Call</a></div>
+          <p class="said" role="status"></p>
         </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="dealers" class="wrap">
+    <div><h2>Dealerships and fleets</h2>
+    <p>Have vehicles that need cleaning on a regular basis? Tell me how many, how often and where, and we can talk about recurring work.</p></div>
+    <a class="btn line" data-text="fleet" href="#quote">Ask About Recurring Work</a>
+  </section>
+
+  <section id="reviews" class="wrap" hidden>
+    <h2>Google reviews</h2>
+    <div id="quotes"></div>
+    <div class="acts" id="gLinks"></div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div><h2>Service area</h2>
+    <p id="area">I’m based in San Marcos, CA, and I come to you. Include your ZIP code when you text so I can confirm I can get there.</p></div>
+    <div><h2>Questions</h2>
+      <div id="faqs">
+        <details><summary>How do I get a quote?</summary><p>Text your vehicle’s year, make and model, your ZIP code, the service you want and a few photos.</p></details>
+        <details><summary>Does sending a text book my appointment?</summary><p>No. It starts a quote. Your appointment is set once we’ve agreed on the price and time by text.</p></details>
+        <details><summary>How do I send photos of my car?</summary><p>Once your messaging app opens, attach them to the text before you send it, or add them to the thread afterward.</p></details>
       </div>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <!-- Pricing -->
-    <section id="pricing" class="section alt">
-      <div class="container">
-        <h2>Pricing</h2>
-        <p class="muted">Simple, transparent, and fair. Ask about <strong>$10 off first detail</strong>.</p>
+<footer>
+  <div class="wrap">
+    <img loading="lazy" src="assets/logo-320.webp" width="320" height="235" alt="Precision Mobile Detailing logo">
+    <p>Precision Mobile Detailing<br>San Marcos, CA</p>
+    <p><a data-call href="#quote"><span data-phone>Call</span></a><br><a data-ig href="https://www.instagram.com/precisionpromobiledetailing/">Instagram</a></p>
+  </div>
+</footer>
 
-        <div class="priceGrid">
-          <div class="priceCard">
-            <div class="priceTop">
-              <div>
-                <div class="priceName">Quick Wash</div>
-                <div class="priceValue">$40 <span class="per">/starting</span></div>
-              </div>
-            </div>
-            <ul>
-              <li>Hand wash + dry</li>
-              <li>Wheels + tires</li>
-              <li>Windows</li>
-            </ul>
-            <a class="btn ghost full" href="sms:+19493751329?&body=Hi%20Precision%20Mobile%20Detailing!%20I%20want%20to%20book%20a%20Quick%20Wash.%20My%20car%20is%20a%20____%20and%20I%E2%80%99m%20in%20____.%20Best%20time%20is%20____.">Book Quick Wash</a>
-          </div>
+<div class="stick"><a class="btn" data-text="quote" href="#quote">Text for a Quote</a></div>
 
-          <div class="priceCard featured">
-            <div class="tag">Most popular</div>
-            <div class="priceTop">
-              <div>
-                <div class="priceName">Full Detail</div>
-                <div class="priceValue">$80 <span class="per">/starting</span></div>
-              </div>
-            </div>
-            <ul>
-              <li>Interior vacuum + wipe</li>
-              <li>Exterior detail</li>
-              <li>Finishing touches</li>
-            </ul>
-            <a class="btn primary full" href="sms:+19493751329?&body=Hi%20Precision%20Mobile%20Detailing!%20I%20want%20to%20book%20a%20Full%20Detail.%20My%20car%20is%20a%20____%20and%20I%E2%80%99m%20in%20____.%20Best%20time%20is%20____.">Book Full Detail</a>
-          </div>
+<dialog id="viewer" aria-label="Photo viewer">
+  <img id="big" alt="">
+  <div><button type="button" id="prev">Previous</button><span id="pos" aria-live="polite"></span><button type="button" id="next">Next</button><button type="button" data-close>Close</button></div>
+</dialog>
 
-          <div class="priceCard">
-            <div class="priceTop">
-              <div>
-                <div class="priceName">Wax Finish</div>
-                <div class="priceValue">$— <span class="per">/quote</span></div>
-              </div>
-            </div>
-            <ul>
-              <li>Added protection</li>
-              <li>Deep gloss</li>
-              <li>Great for resale</li>
-            </ul>
-            <a class="btn ghost full" href="sms:+19493751329?&body=Hi%20Precision%20Mobile%20Detailing!%20I%20want%20a%20Wax%20Finish%20quote.%20My%20car%20is%20a%20____.%20Can%20I%20send%20photos%3F%20I%E2%80%99m%20in%20____.">Text for Wax Quote</a>
-          </div>
-        </div>
+<dialog id="send" aria-labelledby="sendT">
+  <h2 id="sendT">Text this from your phone</h2>
+  <p>Send it to <strong data-phone></strong> and attach photos if you have them.</p>
+  <pre id="msg"></pre>
+  <div class="acts"><button class="btn" type="button" data-copy>Copy message</button><a class="btn line" id="open" href="#quote">Open messaging app</a><a class="btn line" data-call href="#quote">Call</a></div>
+  <p class="said" role="status"></p>
+  <button class="plain" type="button" data-close>Close</button>
+</dialog>
 
-        <p class="fine center">
-          Final price depends on size/condition (pet hair, heavy stains, etc.). We’ll confirm before starting.
-        </p>
-      </div>
-    </section>
-
-    <!-- Flyers (your images) -->
-    <section id="flyers" class="section">
-      <div class="container">
-        <h2>Flyers</h2>
-        <p class="muted">Tap any flyer to view full size.</p>
-
-        <div class="flyerGrid">
-          <a class="flyerCard" href="assets/flyer-standard.jpg" target="_blank" rel="noreferrer">
-            <img src="assets/flyer-standard.jpg" alt="Standard exterior wash flyer">
-          </a>
-          <a class="flyerCard" href="assets/flyer-premium.jpg" target="_blank" rel="noreferrer">
-            <img src="assets/flyer-premium.jpg" alt="Premium interior and exterior detail flyer">
-          </a>
-          <a class="flyerCard wide" href="assets/flyer-main.jpg" target="_blank" rel="noreferrer">
-            <img src="assets/flyer-main.jpg" alt="Main Precision Mobile Detailing flyer">
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Reviews -->
-    <section id="reviews" class="section alt">
-      <div class="container">
-        <h2>What customers say</h2>
-        <p class="muted">Replace these with real reviews when you have them.</p>
-
-        <div class="grid3">
-          <div class="quote">
-            <p>“Showed up on time and my car looked brand new. Worth it.”</p>
-            <span>— Local customer</span>
-          </div>
-          <div class="quote">
-            <p>“Interior was spotless, even the tight spots. Super friendly.”</p>
-            <span>— Local customer</span>
-          </div>
-          <div class="quote">
-            <p>“Fast and affordable. I booked again the next month.”</p>
-            <span>— Local customer</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" class="section">
-      <div class="container">
-        <h2>FAQ</h2>
-        <div class="faq">
-          <details>
-            <summary>Do you come to apartments?</summary>
-            <p>Yes — apartment-friendly service. Let us know your parking setup and we’ll work with it.</p>
-          </details>
-
-          <details>
-            <summary>Do you bring water and supplies?</summary>
-            <p>We bring supplies. If you have water access, it helps — if not, text us and we’ll confirm options.</p>
-          </details>
-
-          <details>
-            <summary>How long does it take?</summary>
-            <p>Quick Wash: ~45–60 minutes. Full Detail: ~1.5–2.5 hours depending on condition.</p>
-          </details>
-
-          <details>
-            <summary>What areas do you serve?</summary>
-            <p>San Marcos + nearby (Escondido, Vista, Carlsbad, Oceanside). Text your city to confirm.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact + Gallery -->
-    <section id="contact" class="section alt">
-      <div class="container contactGrid">
-        <div class="contactLeft">
-          <h2>Book now</h2>
-          <p class="muted">Call or text and we’ll lock in a time.</p>
-
-          <div class="contactBtns">
-            <a class="btn primary full" href="tel:+19493751329">Call (949) 375-1329</a>
-            <a class="btn ghost full" href="sms:+19493751329?&body=Hi%20Precision%20Mobile%20Detailing!%20I%20want%20to%20book%20a%20detail.%20My%20car%20is%20a%20____%20and%20I%20need%20____.%20I%E2%80%99m%20located%20in%20____.%20Best%20time%20is%20____.">Text quick booking message</a>
-          </div>
-
-          <div class="smallBox">
-            <div><strong>Service area</strong> San Marcos + nearby</div>
-            <div class="fine">Hours: update this anytime in your code.</div>
-          </div>
-        </div>
-
-        <div class="contactRight">
-          <div class="card">
-            <div class="cardHead">
-              <div class="cardTitle">Before & after gallery</div>
-              <div class="cardSub">Add photos in <code>/assets</code> and update filenames below.</div>
-            </div>
-
-            <div class="gallery">
-              <div class="galItem">
-                <img src="assets/gallery1.jpg" alt="Car after detailing example 1" onerror="this.style.display='none'">
-                <div class="galLabel">gallery1.jpg</div>
-              </div>
-              <div class="galItem">
-                <img src="assets/gallery2.jpg" alt="Car after detailing example 2" onerror="this.style.display='none'">
-                <div class="galLabel">gallery2.jpg</div>
-              </div>
-              <div class="galItem">
-                <img src="assets/gallery3.jpg" alt="Car after detailing example 3" onerror="this.style.display='none'">
-                <div class="galLabel">gallery3.jpg</div>
-              </div>
-              <div class="galItem">
-                <img src="assets/gallery4.jpg" alt="Car after detailing example 4" onerror="this.style.display='none'">
-                <div class="galLabel">gallery4.jpg</div>
-              </div>
-            </div>
-
-            <p class="fine">
-              Tip: upload photos as <code>gallery1.jpg</code>, <code>gallery2.jpg</code>, etc. into <code>assets/</code>.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="container footRow">
-        <div>© <span id="year"></span> Precision Mobile Detailing. All rights reserved.</div>
-        <div class="fine">Built with GitHub Pages.</div>
-      </div>
-    </footer>
-  </main>
-
-  <script src="script.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
