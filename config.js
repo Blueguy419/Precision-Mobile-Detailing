@@ -12,13 +12,13 @@ window.SITE = {
   // Number that receives quote texts and calls. Digits only, with +1.
   phone: "+19493751329",
   // Change to true once you've checked the number above.
-  phoneConfirmed: false,
+  phoneConfirmed: true,
 
   // ---------- SERVICES ----------
   // price:    "" shows "Request a quote". Example: "From $50"
   // includes: what's in the package. Example: ["Hand wash and dry", "Windows"]
   // Change servicesConfirmed to true once you offer all services listed.
-  servicesConfirmed: false,
+  servicesConfirmed: true,
   services: [
     { name: "Exterior Wash",   about: "For the outside of your car, truck or SUV.", includes: [], price: "" },
     { name: "Interior Detail", about: "For the inside of your vehicle.",            includes: [], price: "" },
@@ -54,5 +54,5 @@ window.SITE = {
   // ---------- PREVIEW BAR ----------
   // Shows the list of unconfirmed details and asks search engines not to
   // list the page. Change to false when you're ready to launch.
-  preview: true
+  preview: false
 };
