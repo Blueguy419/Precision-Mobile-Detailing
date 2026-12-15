@@ -1,5 +1,5 @@
 /*
-  PRECISION MOBILE DETAILING: SITE SETTINGS
+  MYRICKS DETAILING CO.: SITE SETTINGS
   This is the only file you need to edit for day-to-day changes.
   Change text between the quotes, save, and refresh the page.
 
