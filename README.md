@@ -1,4 +1,4 @@
-# Precision Mobile Detailing website
+# Myricks Detailing Co. website
 
 Plain HTML, CSS and JavaScript. No build step, accounts or subscriptions.
 

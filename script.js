@@ -19,8 +19,8 @@
   const isPhone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
     (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const blank = {
-    quote: "Hi Precision Mobile Detailing, I'd like a quote.\n\nVehicle (year, make, model): \nZIP code: \nService: \nNotes: \n\nI can attach photos here.",
-    fleet: "Hi Precision Mobile Detailing, I'd like to ask about recurring work.\n\nBusiness: \nCity or ZIP code: \nNumber of vehicles: \nHow often: \nContact name: "
+    quote: "Hi Myricks Detailing Co., I'd like a quote.\n\nVehicle (year, make, model): \nZIP code: \nService: \nNotes: \n\nI can attach photos here.",
+    fleet: "Hi Myricks Detailing Co., I'd like to ask about recurring work.\n\nBusiness: \nCity or ZIP code: \nNumber of vehicles: \nHow often: \nContact name: "
   };
   let message = blank.quote;
   const sheet = $("#send");
@@ -88,7 +88,7 @@
     const bad = ["year", "zip", "car"].filter(n => !check(n));
     if (bad.length) return form.elements[bad[0]].focus();
     const v = n => form.elements[n].value.trim();
-    message = `Hi Precision Mobile Detailing, I'd like a quote.\n\nVehicle: ${v("year")} ${v("car")}\nZIP code: ${v("zip")}\nService: ${v("service")}` +
+    message = `Hi Myricks Detailing Co., I'd like a quote.\n\nVehicle: ${v("year")} ${v("car")}\nZIP code: ${v("zip")}\nService: ${v("service")}` +
       (v("notes") ? `\nNotes: ${v("notes")}` : "");
     if (isPhone) { $("#after").hidden = false; $("#after .said").textContent = ""; location.href = sms(message); }
     else showSheet(message);
